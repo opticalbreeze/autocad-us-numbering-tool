@@ -1,0 +1,19 @@
+# AutoCAD temporary files
+*.dwl
+*.dwl2
+*.bak
+~$*
+
+# AutoCAD drawing files
+*.dwg
+
+# Excel files
+*.xlsx
+
+# CSV output files
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
